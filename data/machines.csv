@@ -1,0 +1,2 @@
+id,name,type,rated_power_kw,warn_limit,alarm_limit,run_threshold,baseline_mean,baseline_std
+motor-01,Motor 01,motor,11,2.8,4.5,0.5,1.386,0.08
